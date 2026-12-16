@@ -1,0 +1,12 @@
+{
+  "versionCode": 6,
+  "versionName": "1.2.1",
+  "minRequiredVersionCode": 0,
+  "publishedAt": "2026-12-16T16:56:23Z",
+  "changelog": "- Thêm tính năng tự động kiểm tra và tải bản cập nhật ứng dụng trực tiếp từ GitHub Releases\n- Xác minh toàn vẹn SHA-256 trước khi cài đặt đè giữ nguyên dữ liệu\n- Hỗ trợ kiểm tra thủ công trong tab Cài đặt và tự dọn tệp APK cũ sau khi nâng cấp",
+  "apkUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/download/v1.2.1/IrisBA_v1.2.1.apk",
+  "mirrors": [],
+  "releasePageUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/tag/v1.2.1",
+  "size": 34197402,
+  "sha256": "5ee609a4bb216dff6b32aa96492dd545ddebfd888befe252af4574965c8f09b9"
+}
