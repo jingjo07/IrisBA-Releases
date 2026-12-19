@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.1",
+  "versionCode": 1,
+  "versionName": "1.0.0",
   "minRequiredVersionCode": 0,
-  "publishedAt": "2026-12-16T16:56:23Z",
-  "changelog": "- Thêm tính năng tự động kiểm tra và tải bản cập nhật ứng dụng trực tiếp từ GitHub Releases\n- Xác minh toàn vẹn SHA-256 trước khi cài đặt đè giữ nguyên dữ liệu\n- Hỗ trợ kiểm tra thủ công trong tab Cài đặt và tự dọn tệp APK cũ sau khi nâng cấp",
-  "apkUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/download/v1.2.1/IrisBA_v1.2.1.apk",
+  "publishedAt": "2026-12-19T13:00:13Z",
+  "changelog": "- Phát hành Iris BA v1.0.0 (cài đặt Việt hóa Blue Archive JP & Global)\n- Hỗ trợ Root & Shizuku, kiểm tra & cập nhật ứng dụng tự động qua GitHub Releases\n- Xác minh toàn vẹn SHA-256 trước khi cài đặt đè giữ nguyên dữ liệu",
+  "apkUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/download/v1.0.0/IrisBA_v1.0.0.apk",
   "mirrors": [],
-  "releasePageUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/tag/v1.2.1",
-  "size": 34197402,
-  "sha256": "5ee609a4bb216dff6b32aa96492dd545ddebfd888befe252af4574965c8f09b9"
+  "releasePageUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/tag/v1.0.0",
+  "size": 34197404,
+  "sha256": "f6549a9084aed3fafc5e9396ebda256b1caf599a8ee79237f170356d36c2fdff"
 }
