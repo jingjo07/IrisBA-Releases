@@ -4,9 +4,9 @@ Kho phát hành APK chính thức và tệp kiểm tra cập nhật tự động
 
 ## Tải phiên bản mới nhất
 
-- **Phiên bản mới nhất:** [v1.2.1](https://github.com/jingjo07/IrisBA-Releases/releases/tag/v1.2.1) (`versionCode 6`)
-- **Tải trực tiếp APK:** [IrisBA_v1.2.1.apk](https://github.com/jingjo07/IrisBA-Releases/releases/download/v1.2.1/IrisBA_v1.2.1.apk)
-- **SHA-256:** `5ee609a4bb216dff6b32aa96492dd545ddebfd888befe252af4574965c8f09b9`
+- **Phiên bản mới nhất:** [v1.0.0](https://github.com/jingjo07/IrisBA-Releases/releases/tag/v1.0.0) (`versionCode 1`)
+- **Tải trực tiếp APK:** [IrisBA_v1.0.0.apk](https://github.com/jingjo07/IrisBA-Releases/releases/download/v1.0.0/IrisBA_v1.0.0.apk)
+- **SHA-256:** `f6549a9084aed3fafc5e9396ebda256b1caf599a8ee79237f170356d36c2fdff`
 
 ## Cộng đồng Iris Team
 
