@@ -2,11 +2,11 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "minRequiredVersionCode": 0,
-  "publishedAt": "2026-12-19T13:00:13Z",
-  "changelog": "- Phát hành Iris BA v1.0.0 (cài đặt Việt hóa Blue Archive JP & Global)\n- Hỗ trợ Root & Shizuku, kiểm tra & cập nhật ứng dụng tự động qua GitHub Releases\n- Xác minh toàn vẹn SHA-256 trước khi cài đặt đè giữ nguyên dữ liệu",
+  "publishedAt": "2026-12-19T13:22:52Z",
+  "changelog": "- Phát hành Iris BA v1.0.0 (cài đặt Việt hóa Blue Archive JP & Global)\n- Hỗ trợ Root & Shizuku, kiểm tra & cập nhật ứng dụng tự động qua GitHub Releases\n- Xác minh toàn vẹn SHA-256 trước khi cài đặt đè giữ nguyên dữ liệu\n- Sửa lỗi nhận nhầm tệp tạm .gen1.tmp của ExcelDB.db/Excel.zip khi game đang cập nhật dở\n- Bổ sung đối chiếu TableCatalog (>1MB) và hỗ trợ cập nhật khóa SQLCipher động từ xa",
   "apkUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/download/v1.0.0/IrisBA_v1.0.0.apk",
   "mirrors": [],
   "releasePageUrl": "https://github.com/jingjo07/IrisBA-Releases/releases/tag/v1.0.0",
-  "size": 34197404,
-  "sha256": "f6549a9084aed3fafc5e9396ebda256b1caf599a8ee79237f170356d36c2fdff"
+  "size": 34197400,
+  "sha256": "ef1b03dfea4658b5552b8fc0531179ad4aa89dcc92087984f57ee269b92fb882"
 }
